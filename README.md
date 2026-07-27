@@ -60,5 +60,5 @@ by email.
 
 To request access, please contact:
 
-- **Email:** `sunzeyuan@stu.ouc.edu.cn`
+- **Email:** ``
 - **Suggested subject:** `Request for Multi-Environment FFIA Dataset`

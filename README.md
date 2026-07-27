@@ -4,7 +4,7 @@ This repository provides the dataset materials and evaluation split
 files for the multi-environment Fish Feeding Intensity Assessment
 (FFIA) benchmark introduced in:
 
-> **RAFT: **
+> **RAFT**
 
 The benchmark is designed to evaluate FFIA models under heterogeneous
 aquaculture conditions, including variations in illumination, water

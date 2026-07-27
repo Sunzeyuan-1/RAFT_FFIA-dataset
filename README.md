@@ -4,8 +4,7 @@ This repository provides the dataset materials and evaluation split
 files for the multi-environment Fish Feeding Intensity Assessment
 (FFIA) benchmark introduced in:
 
-> **RAFT: A Region-Aware Frequency Transformer for Multi-Environment
-> Fish Feeding Intensity Assessment**
+> **RAFT: **
 
 The benchmark is designed to evaluate FFIA models under heterogeneous
 aquaculture conditions, including variations in illumination, water

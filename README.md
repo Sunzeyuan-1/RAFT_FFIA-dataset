@@ -49,6 +49,8 @@ conditions, and citation requirements specified by their respective
 authors. Users of the reorganized data should cite both the original
 datasets and the RAFT paper.
 
+Our dataset can be found at: https://zenodo.org/
+
 ### 1.2 Real-World Aquaculture Data
 
 The remaining environments were recorded at real aquaculture

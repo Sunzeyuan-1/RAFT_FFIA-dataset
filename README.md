@@ -1,4 +1,4 @@
-# RAFT-FFIA: Multi-Environment Fish Feeding Intensity Assessment Benchmark
+# RAFT-FFIA: Fish Feeding Intensity Assessment Benchmark across Feeding Sessions
 
 This repository provides the dataset materials and evaluation split
 files for the multi-environment Fish Feeding Intensity Assessment
@@ -19,11 +19,9 @@ Due to data ownership and access considerations, this repository
 currently provides:
 
 1. reorganized data derived from two existing public FFIA datasets;
-2. unified annotations and file-index information;
-3. data split files for the three evaluation protocols;
-4. instructions for requesting access to the non-public real-world
-   aquaculture data.
-
+2. instructions for requesting access to the non-public real-world
+   aquaculture data;
+3. unified annotations and file-index information.
 ---
 
 ## 1. Data Availability
@@ -48,7 +46,6 @@ conditions, and citation requirements specified by their respective
 authors. Users of the reorganized data should cite both the original
 datasets and the RAFT paper.
 
-Our dataset can be found at: https://zenodo.org/
 
 ### 1.2 Real-World Aquaculture Data
 
@@ -61,5 +58,5 @@ by email.
 
 To request access, please contact:
 
-- **Email:** ``
-- **Suggested subject:** `Request for Multi-Environment FFIA Dataset`
+- **Email:** `sunzeyuan@stu.ouc.edu.cn`
+- **Suggested subject:** `Request for FFIA Dataset`
